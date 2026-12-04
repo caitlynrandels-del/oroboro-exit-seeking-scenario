@@ -1,0 +1,841 @@
+arm,cancer,sponge,outcome,n,diff,lo,hi
+SSTAR_L,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+SSTAR_L,Colorectal,False,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+SSTAR_L,Colorectal,True,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+SSTAR_L,ER+ Breast,False,eliminated,16,-0.125,-0.29236686251067345,0.042366862510673425
+SSTAR_L,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+SSTAR_L,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+SSTAR_L,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+SSTAR_L,Lung,False,eliminated,16,0.0625,-0.06,0.185
+SSTAR_L,Lung,False,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+SSTAR_L,Lung,True,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Lung,True,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+SSTAR_L,Melanoma,False,eliminated,16,-0.0625,-0.185,0.06
+SSTAR_L,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+SSTAR_L,Melanoma,True,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Prostate,False,overt_any,16,0.0,0.0,0.0
+SSTAR_L,Prostate,False,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+SSTAR_L,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+SSTAR_L,Prostate,True,eliminated,16,0.0,0.0,0.0
+SSTAR_L,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Colorectal,False,overt_any,16,0.0,0.0,0.0
+CTRL_NOEXIT,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+CTRL_NOEXIT,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Colorectal,True,overt_any,16,0.0,0.0,0.0
+CTRL_NOEXIT,Colorectal,True,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+CTRL_NOEXIT,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+CTRL_NOEXIT,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+CTRL_NOEXIT,Lung,False,eliminated,16,0.0625,-0.06,0.185
+CTRL_NOEXIT,Lung,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+CTRL_NOEXIT,Lung,True,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,Lung,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Melanoma,False,overt_any,16,0.0,0.0,0.0
+CTRL_NOEXIT,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+CTRL_NOEXIT,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Melanoma,True,overt_any,16,0.0,0.0,0.0
+CTRL_NOEXIT,Melanoma,True,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+CTRL_NOEXIT,Prostate,False,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_NOEXIT,Prostate,True,overt_any,16,0.0,0.0,0.0
+CTRL_NOEXIT,Prostate,True,eliminated,16,0.0,0.0,0.0
+CTRL_NOEXIT,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+CTRL_SSTAR,Colorectal,False,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+CTRL_SSTAR,Colorectal,True,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+CTRL_SSTAR,ER+ Breast,False,eliminated,16,-0.125,-0.29236686251067345,0.042366862510673425
+CTRL_SSTAR,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+CTRL_SSTAR,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+CTRL_SSTAR,Lung,False,eliminated,16,0.0625,-0.06,0.185
+CTRL_SSTAR,Lung,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+CTRL_SSTAR,Lung,True,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Lung,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+CTRL_SSTAR,Melanoma,False,eliminated,16,-0.0625,-0.185,0.06
+CTRL_SSTAR,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+CTRL_SSTAR,Melanoma,True,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Prostate,False,overt_any,16,0.0,0.0,0.0
+CTRL_SSTAR,Prostate,False,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+CTRL_SSTAR,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+CTRL_SSTAR,Prostate,True,eliminated,16,0.0,0.0,0.0
+CTRL_SSTAR,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+E1,Colorectal,False,overt_any,16,-0.0625,-0.185,0.06
+E1,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Colorectal,False,cells_exiting,16,3.5,1.6578780351634332,5.342121964836567
+E1,Colorectal,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E1,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+E1,Colorectal,True,cells_exiting,16,3.0,1.2107729788164574,4.789227021183542
+E1,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+E1,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+E1,ER+ Breast,False,cells_exiting,16,1.375,0.25942018065342665,2.490579819346573
+E1,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+E1,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E1,ER+ Breast,True,cells_exiting,16,1.5,0.18519202923012368,2.814807970769876
+E1,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+E1,Lung,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Lung,False,cells_exiting,16,2.25,0.05500417616190756,4.444995823838092
+E1,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+E1,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Lung,True,cells_exiting,16,1.5625,0.07659300986456974,3.0484069901354305
+E1,Melanoma,False,overt_any,16,0.0,0.0,0.0
+E1,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+E1,Melanoma,False,cells_exiting,16,1.0,0.3305325499573063,1.6694674500426938
+E1,Melanoma,True,overt_any,16,0.0,0.0,0.0
+E1,Melanoma,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Melanoma,True,cells_exiting,16,0.875,0.28496186563917747,1.4650381343608225
+E1,Prostate,False,overt_any,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Prostate,False,eliminated,16,0.0625,-0.06,0.185
+E1,Prostate,False,cells_exiting,16,2.375,0.5779621595525597,4.17203784044744
+E1,Prostate,True,overt_any,16,0.0,0.0,0.0
+E1,Prostate,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E1,Prostate,True,cells_exiting,16,2.25,0.6546755815822289,3.8453244184177713
+E2,Colorectal,False,overt_any,16,0.0,0.0,0.0
+E2,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+E2,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+E2,Colorectal,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E2,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E2,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+E2,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+E2,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+E2,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+E2,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+E2,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E2,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+E2,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+E2,Lung,False,eliminated,16,0.0625,-0.06,0.185
+E2,Lung,False,cells_exiting,16,0.0,0.0,0.0
+E2,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+E2,Lung,True,eliminated,16,0.0,0.0,0.0
+E2,Lung,True,cells_exiting,16,0.0,0.0,0.0
+E2,Melanoma,False,overt_any,16,0.0,0.0,0.0
+E2,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+E2,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+E2,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E2,Melanoma,True,eliminated,16,0.0,0.0,0.0
+E2,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+E2,Prostate,False,overt_any,16,0.125,-0.042366862510673425,0.29236686251067345
+E2,Prostate,False,eliminated,16,0.0625,-0.06,0.185
+E2,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+E2,Prostate,True,overt_any,16,0.0,0.0,0.0
+E2,Prostate,True,eliminated,16,0.0,0.0,0.0
+E2,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+E4,Colorectal,False,overt_any,16,0.0,0.0,0.0
+E4,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+E4,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+E4,Colorectal,True,overt_any,16,-0.0625,-0.185,0.06
+E4,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E4,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+E4,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+E4,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+E4,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+E4,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+E4,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E4,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+E4,Lung,False,overt_any,16,0.0,-0.17892270211835426,0.17892270211835426
+E4,Lung,False,eliminated,16,0.0625,-0.06,0.185
+E4,Lung,False,cells_exiting,16,0.0,0.0,0.0
+E4,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+E4,Lung,True,eliminated,16,0.0,0.0,0.0
+E4,Lung,True,cells_exiting,16,0.0,0.0,0.0
+E4,Melanoma,False,overt_any,16,0.0,0.0,0.0
+E4,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+E4,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+E4,Melanoma,True,overt_any,16,0.0,0.0,0.0
+E4,Melanoma,True,eliminated,16,0.0,0.0,0.0
+E4,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+E4,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+E4,Prostate,False,eliminated,16,0.0,0.0,0.0
+E4,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+E4,Prostate,True,overt_any,16,0.0,0.0,0.0
+E4,Prostate,True,eliminated,16,0.0,0.0,0.0
+E4,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+E7,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+E7,Colorectal,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7,Colorectal,False,cells_exiting,16,1.6875,0.3639707848584024,3.0110292151415976
+E7,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7,Colorectal,True,cells_exiting,16,0.8125,0.09193338267721562,1.5330666173227843
+E7,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7,ER+ Breast,False,cells_exiting,16,0.5,-0.03676810635506278,1.036768106355063
+E7,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7,ER+ Breast,True,cells_exiting,16,0.8125,-0.3221965453371223,1.9471965453371223
+E7,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7,Lung,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7,Lung,False,cells_exiting,16,0.9375,-0.17223551653836267,2.047235516538363
+E7,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7,Lung,True,cells_exiting,16,0.4375,-0.06758043913816336,0.9425804391381634
+E7,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7,Melanoma,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7,Melanoma,False,cells_exiting,16,0.25,0.03086533820502063,0.46913466179497937
+E7,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7,Melanoma,True,eliminated,16,0.0,0.0,0.0
+E7,Melanoma,True,cells_exiting,16,0.25,0.03086533820502063,0.46913466179497937
+E7,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7,Prostate,False,cells_exiting,16,0.75,-0.13562219183276258,1.6356221918327627
+E7,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7,Prostate,True,eliminated,16,0.0625,-0.06,0.185
+E7,Prostate,True,cells_exiting,16,0.6875,-0.06565088129803043,1.4406508812980303
+E7_N1_C50,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+E7_N1_C50,Colorectal,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N1_C50,Colorectal,False,cells_exiting,16,1.6875,0.40076398071192054,2.9742360192880795
+E7_N1_C50,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_N1_C50,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7_N1_C50,Colorectal,True,cells_exiting,16,0.75,0.0686826485892692,1.4313173514107307
+E7_N1_C50,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N1_C50,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N1_C50,ER+ Breast,False,cells_exiting,16,0.375,-0.05867998954682396,0.808679989546824
+E7_N1_C50,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N1_C50,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_N1_C50,ER+ Breast,True,cells_exiting,16,0.8125,-0.24932370633421685,1.8743237063342169
+E7_N1_C50,Lung,False,overt_any,16,-0.25,-0.5329016319029166,0.03290163190291662
+E7_N1_C50,Lung,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_N1_C50,Lung,False,cells_exiting,16,0.875,-0.18162907398954342,1.9316290739895434
+E7_N1_C50,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_N1_C50,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7_N1_C50,Lung,True,cells_exiting,16,0.1875,-0.18,0.5549999999999999
+E7_N1_C50,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_N1_C50,Melanoma,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N1_C50,Melanoma,False,cells_exiting,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N1_C50,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N1_C50,Melanoma,True,eliminated,16,0.0,0.0,0.0
+E7_N1_C50,Melanoma,True,cells_exiting,16,0.3125,0.017480932819588735,0.6075190671804113
+E7_N1_C50,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_N1_C50,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N1_C50,Prostate,False,cells_exiting,16,0.75,-0.13562219183276258,1.6356221918327627
+E7_N1_C50,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N1_C50,Prostate,True,eliminated,16,0.0625,-0.06,0.185
+E7_N1_C50,Prostate,True,cells_exiting,16,0.6875,-0.06565088129803043,1.4406508812980303
+E7_N4_C50,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+E7_N4_C50,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_N4_C50,Colorectal,False,cells_exiting,16,1.6875,0.49100668618667154,2.8839933138133285
+E7_N4_C50,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_N4_C50,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7_N4_C50,Colorectal,True,cells_exiting,16,0.9375,0.052442798458766315,1.8225572015412337
+E7_N4_C50,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N4_C50,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N4_C50,ER+ Breast,False,cells_exiting,16,0.4375,-0.09833540694259213,0.9733354069425921
+E7_N4_C50,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N4_C50,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_N4_C50,ER+ Breast,True,cells_exiting,16,0.8125,-0.24932370633421685,1.8743237063342169
+E7_N4_C50,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_N4_C50,Lung,False,eliminated,16,0.375,0.13,0.62
+E7_N4_C50,Lung,False,cells_exiting,16,1.0625,-0.15718011516681418,2.282180115166814
+E7_N4_C50,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_N4_C50,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C50,Lung,True,cells_exiting,16,0.4375,-0.06758043913816336,0.9425804391381634
+E7_N4_C50,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C50,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N4_C50,Melanoma,False,cells_exiting,16,0.25,0.03086533820502063,0.46913466179497937
+E7_N4_C50,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C50,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C50,Melanoma,True,cells_exiting,16,0.375,0.07162179819022374,0.6783782018097763
+E7_N4_C50,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_N4_C50,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N4_C50,Prostate,False,cells_exiting,16,0.875,-0.15088417149955746,1.9008841714995575
+E7_N4_C50,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C50,Prostate,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C50,Prostate,True,cells_exiting,16,0.8125,-0.08601892022372015,1.71101892022372
+E7_N2_C25,Colorectal,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_N2_C25,Colorectal,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N2_C25,Colorectal,False,cells_exiting,16,1.5,0.36839347238833353,2.6316065276116665
+E7_N2_C25,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_N2_C25,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C25,Colorectal,True,cells_exiting,16,1.0,-0.027832671206748483,2.0278326712067485
+E7_N2_C25,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N2_C25,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N2_C25,ER+ Breast,False,cells_exiting,16,0.375,-0.05867998954682396,0.808679989546824
+E7_N2_C25,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N2_C25,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C25,ER+ Breast,True,cells_exiting,16,0.75,-0.270016339738405,1.770016339738405
+E7_N2_C25,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_N2_C25,Lung,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_N2_C25,Lung,False,cells_exiting,16,1.0,-0.15955163748752477,2.1595516374875245
+E7_N2_C25,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_N2_C25,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7_N2_C25,Lung,True,cells_exiting,16,0.375,-0.02005062966662896,0.770050629666629
+E7_N2_C25,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C25,Melanoma,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N2_C25,Melanoma,False,cells_exiting,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N2_C25,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C25,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+E7_N2_C25,Melanoma,True,cells_exiting,16,0.375,0.022790308670152137,0.7272096913298478
+E7_N2_C25,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_N2_C25,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N2_C25,Prostate,False,cells_exiting,16,0.6875,-0.1838875429451582,1.558887542945158
+E7_N2_C25,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C25,Prostate,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C25,Prostate,True,cells_exiting,16,0.5625,0.02666459305740787,1.0983354069425921
+E7_N2_C100,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+E7_N2_C100,Colorectal,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_N2_C100,Colorectal,False,cells_exiting,16,1.5625,0.3760825987452814,2.748917401254719
+E7_N2_C100,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_N2_C100,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C100,Colorectal,True,cells_exiting,16,1.0,0.05323005258229008,1.9467699474177098
+E7_N2_C100,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N2_C100,ER+ Breast,False,eliminated,16,0.0625,-0.06,0.185
+E7_N2_C100,ER+ Breast,False,cells_exiting,16,0.5,-0.03676810635506278,1.036768106355063
+E7_N2_C100,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N2_C100,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C100,ER+ Breast,True,cells_exiting,16,0.75,-0.270016339738405,1.770016339738405
+E7_N2_C100,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_N2_C100,Lung,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_N2_C100,Lung,False,cells_exiting,16,1.125,-0.23616555446671006,2.48616555446671
+E7_N2_C100,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_N2_C100,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7_N2_C100,Lung,True,cells_exiting,16,0.3125,-0.07616813178683257,0.7011681317868326
+E7_N2_C100,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C100,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N2_C100,Melanoma,False,cells_exiting,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N2_C100,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C100,Melanoma,True,eliminated,16,0.0,0.0,0.0
+E7_N2_C100,Melanoma,True,cells_exiting,16,0.3125,0.017480932819588735,0.6075190671804113
+E7_N2_C100,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_N2_C100,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N2_C100,Prostate,False,cells_exiting,16,0.75,-0.23813291953393934,1.7381329195339394
+E7_N2_C100,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N2_C100,Prostate,True,eliminated,16,0.0625,-0.06,0.185
+E7_N2_C100,Prostate,True,cells_exiting,16,0.75,-0.22179901900204302,1.721799019002043
+E7_N4_C100,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+E7_N4_C100,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_N4_C100,Colorectal,False,cells_exiting,16,1.625,0.45343196242528605,2.7965680375747137
+E7_N4_C100,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_N4_C100,Colorectal,True,eliminated,16,0.0,0.0,0.0
+E7_N4_C100,Colorectal,True,cells_exiting,16,1.0625,0.12475469875877276,2.000245301241227
+E7_N4_C100,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N4_C100,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N4_C100,ER+ Breast,False,cells_exiting,16,0.4375,-0.09833540694259213,0.9733354069425921
+E7_N4_C100,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_N4_C100,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_N4_C100,ER+ Breast,True,cells_exiting,16,0.8125,-0.3221965453371223,1.9471965453371223
+E7_N4_C100,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_N4_C100,Lung,False,eliminated,16,0.375,0.13,0.62
+E7_N4_C100,Lung,False,cells_exiting,16,1.1875,-0.16592636174513276,2.5409263617451328
+E7_N4_C100,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_N4_C100,Lung,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C100,Lung,True,cells_exiting,16,0.3125,-0.07616813178683257,0.7011681317868326
+E7_N4_C100,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C100,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_N4_C100,Melanoma,False,cells_exiting,16,0.25,0.03086533820502063,0.46913466179497937
+E7_N4_C100,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C100,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C100,Melanoma,True,cells_exiting,16,0.4375,0.08105517023434516,0.7939448297656548
+E7_N4_C100,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_N4_C100,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_N4_C100,Prostate,False,cells_exiting,16,0.8125,-0.1872080823920551,1.812208082392055
+E7_N4_C100,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_N4_C100,Prostate,True,eliminated,16,0.0625,-0.06,0.185
+E7_N4_C100,Prostate,True,cells_exiting,16,0.75,-0.11735997909364793,1.617359979093648
+E7_E2,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+E7_E2,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E2,Colorectal,False,cells_exiting,16,4.125,1.6725512237765292,6.577448776223471
+E7_E2,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_E2,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+E7_E2,Colorectal,True,cells_exiting,16,3.9375,1.56740726271453,6.30759273728547
+E7_E2,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E2,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2,ER+ Breast,False,cells_exiting,16,1.8125,0.3025498076647253,3.3224501923352747
+E7_E2,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E2,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+E7_E2,ER+ Breast,True,cells_exiting,16,2.0,0.06465506950311317,3.935344930496887
+E7_E2,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_E2,Lung,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E2,Lung,False,cells_exiting,16,2.5625,0.2229958680666253,4.902004131933374
+E7_E2,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_E2,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2,Lung,True,cells_exiting,16,1.8125,0.19012635314795623,3.4348736468520435
+E7_E2,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_E2,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2,Melanoma,False,cells_exiting,16,1.125,0.45852794507196337,1.7914720549280365
+E7_E2,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E2,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_E2,Melanoma,True,cells_exiting,16,1.0625,0.5119309761710163,1.6130690238289835
+E7_E2,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_E2,Prostate,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_E2,Prostate,False,cells_exiting,16,3.25,0.3566478495235552,6.143352150476445
+E7_E2,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E2,Prostate,True,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_E2,Prostate,True,cells_exiting,16,2.75,0.6291809758177545,4.8708190241822455
+E7_E4,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+E7_E4,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E4,Colorectal,False,cells_exiting,16,3.9375,1.5073848621241557,6.367615137875845
+E7_E4,Colorectal,True,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_E4,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+E7_E4,Colorectal,True,cells_exiting,16,3.5625,1.2713897342118163,5.853610265788184
+E7_E4,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E4,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E4,ER+ Breast,False,cells_exiting,16,1.75,0.24768844775792265,3.2523115522420776
+E7_E4,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E4,ER+ Breast,True,eliminated,16,0.0625,-0.06,0.185
+E7_E4,ER+ Breast,True,cells_exiting,16,1.625,0.06647131349254054,3.1835286865074597
+E7_E4,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_E4,Lung,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E4,Lung,False,cells_exiting,16,2.4375,0.22457442887625945,4.6504255711237406
+E7_E4,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_E4,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E4,Lung,True,cells_exiting,16,1.5625,0.15401632952312871,2.9709836704768713
+E7_E4,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_E4,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E4,Melanoma,False,cells_exiting,16,1.0625,0.40585733969431037,1.7191426603056896
+E7_E4,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E4,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_E4,Melanoma,True,cells_exiting,16,1.0625,0.5119309761710163,1.6130690238289835
+E7_E4,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_E4,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_E4,Prostate,False,cells_exiting,16,2.75,0.27400457727940575,5.225995422720594
+E7_E4,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E4,Prostate,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_E4,Prostate,True,cells_exiting,16,2.5625,0.41566055948905856,4.709339440510941
+E7_E2E4,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+E7_E2E4,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E2E4,Colorectal,False,cells_exiting,16,3.9375,1.5073848621241557,6.367615137875845
+E7_E2E4,Colorectal,True,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_E2E4,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+E7_E2E4,Colorectal,True,cells_exiting,16,3.5625,1.2713897342118163,5.853610265788184
+E7_E2E4,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E2E4,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2E4,ER+ Breast,False,cells_exiting,16,1.75,0.24768844775792265,3.2523115522420776
+E7_E2E4,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_E2E4,ER+ Breast,True,eliminated,16,0.0625,-0.06,0.185
+E7_E2E4,ER+ Breast,True,cells_exiting,16,1.625,0.06647131349254054,3.1835286865074597
+E7_E2E4,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_E2E4,Lung,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_E2E4,Lung,False,cells_exiting,16,2.4375,0.22457442887625945,4.6504255711237406
+E7_E2E4,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_E2E4,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2E4,Lung,True,cells_exiting,16,1.5625,0.15401632952312871,2.9709836704768713
+E7_E2E4,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_E2E4,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_E2E4,Melanoma,False,cells_exiting,16,1.125,0.45852794507196337,1.7914720549280365
+E7_E2E4,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E2E4,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_E2E4,Melanoma,True,cells_exiting,16,1.0625,0.5119309761710163,1.6130690238289835
+E7_E2E4,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_E2E4,Prostate,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_E2E4,Prostate,False,cells_exiting,16,3.0625,0.26495472184392854,5.860045278156072
+E7_E2E4,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_E2E4,Prostate,True,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_E2E4,Prostate,True,cells_exiting,16,2.5,0.5646550695031132,4.435344930496887
+AU_VENT,Colorectal,False,overt_any,16,0.0,0.0,0.0
+AU_VENT,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Colorectal,True,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_VENT,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT,ER+ Breast,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_VENT,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Lung,False,overt_any,16,0.0,-0.17892270211835426,0.17892270211835426
+AU_VENT,Lung,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Lung,True,overt_any,16,0.0,-0.17892270211835426,0.17892270211835426
+AU_VENT,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_VENT,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_VENT,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+AU_VENT,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_VENT,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_VENT,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_VENT,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_VENT,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_VENT,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Colorectal,False,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_DETECT,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Colorectal,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_DETECT,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_DETECT,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,ER+ Breast,False,eliminated,16,0.0,-0.17892270211835426,0.17892270211835426
+AU_DETECT,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,ER+ Breast,True,eliminated,16,0.0625,-0.06,0.185
+AU_DETECT,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,Lung,False,eliminated,16,0.0625,-0.06,0.185
+AU_DETECT,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_DETECT,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_DETECT,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_DETECT,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_DETECT,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+AU_DETECT,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Prostate,False,overt_any,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_DETECT,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_DETECT,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_DETECT,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_DETECT,Prostate,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_DETECT,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Colorectal,False,overt_any,16,0.0,0.0,0.0
+AU_TASKS,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+AU_TASKS,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Colorectal,True,overt_any,16,0.0,0.0,0.0
+AU_TASKS,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_TASKS,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_TASKS,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_TASKS,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_TASKS,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_TASKS,Lung,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_TASKS,Lung,True,eliminated,16,0.0625,-0.06,0.185
+AU_TASKS,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_TASKS,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_TASKS,Melanoma,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Prostate,False,overt_any,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_TASKS,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_TASKS,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_TASKS,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_TASKS,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Colorectal,False,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_MEETING,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_MEETING,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Colorectal,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_MEETING,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_MEETING,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_MEETING,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+AU_MEETING,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,ER+ Breast,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_MEETING,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_MEETING,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Lung,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_MEETING,Lung,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_MEETING,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_MEETING,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_MEETING,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+AU_MEETING,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_MEETING,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_MEETING,Melanoma,True,eliminated,16,0.0625,-0.06,0.185
+AU_MEETING,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_MEETING,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_MEETING,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_MEETING,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+AU_MEETING,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_MEETING,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Colorectal,False,overt_any,16,0.0,0.0,0.0
+AU_SABOTAGE,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+AU_SABOTAGE,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Colorectal,True,overt_any,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,ER+ Breast,False,eliminated,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,Lung,False,eliminated,16,0.0625,-0.06,0.185
+AU_SABOTAGE,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_SABOTAGE,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_SABOTAGE,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_SABOTAGE,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_SABOTAGE,Melanoma,True,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_SABOTAGE,Prostate,False,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_SABOTAGE,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_SABOTAGE,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_SABOTAGE,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Colorectal,False,overt_any,16,0.0,0.0,0.0
+AU_GHOST,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Colorectal,True,overt_any,16,0.0,0.0,0.0
+AU_GHOST,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+AU_GHOST,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST,Lung,False,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_GHOST,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_GHOST,Melanoma,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_GHOST,Prostate,False,eliminated,16,0.0,0.0,0.0
+AU_GHOST,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_GHOST,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_GHOST,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Colorectal,False,overt_any,16,0.0,0.0,0.0
+AU_CAMERAS,Colorectal,False,eliminated,16,0.0625,-0.06,0.185
+AU_CAMERAS,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Colorectal,True,overt_any,16,0.0,0.0,0.0
+AU_CAMERAS,Colorectal,True,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_CAMERAS,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_CAMERAS,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_CAMERAS,Lung,False,eliminated,16,0.0625,-0.06,0.185
+AU_CAMERAS,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_CAMERAS,Lung,True,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_CAMERAS,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_CAMERAS,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_CAMERAS,Melanoma,True,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_CAMERAS,Prostate,False,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_CAMERAS,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_CAMERAS,Prostate,True,eliminated,16,0.0,0.0,0.0
+AU_CAMERAS,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_VENT_E1,Colorectal,False,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_VENT_E1,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_VENT_E1,Colorectal,False,cells_exiting,16,4.125,1.6401314588762115,6.609868541123788
+AU_VENT_E1,Colorectal,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_VENT_E1,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_VENT_E1,Colorectal,True,cells_exiting,16,3.3125,1.1675253498001426,5.457474650199858
+AU_VENT_E1,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT_E1,ER+ Breast,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT_E1,ER+ Breast,False,cells_exiting,16,1.5625,0.23595074849568176,2.8890492515043182
+AU_VENT_E1,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT_E1,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_VENT_E1,ER+ Breast,True,cells_exiting,16,1.5625,0.23595074849568176,2.8890492515043182
+AU_VENT_E1,Lung,False,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_VENT_E1,Lung,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_VENT_E1,Lung,False,cells_exiting,16,2.125,0.34586584729162917,3.904134152708371
+AU_VENT_E1,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_VENT_E1,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_VENT_E1,Lung,True,cells_exiting,16,1.8125,0.07576275735216642,3.5492372426478336
+AU_VENT_E1,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT_E1,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_VENT_E1,Melanoma,False,cells_exiting,16,1.0625,0.40585733969431037,1.7191426603056896
+AU_VENT_E1,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_VENT_E1,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_VENT_E1,Melanoma,True,cells_exiting,16,1.0,0.43419673619416677,1.5658032638058332
+AU_VENT_E1,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_VENT_E1,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_VENT_E1,Prostate,False,cells_exiting,16,2.8125,0.4781329373182688,5.146867062681731
+AU_VENT_E1,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_VENT_E1,Prostate,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_VENT_E1,Prostate,True,cells_exiting,16,2.6875,0.5725856006290311,4.802414399370969
+AU_GHOST_E1,Colorectal,False,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST_E1,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Colorectal,False,cells_exiting,16,3.5,1.6578780351634332,5.342121964836567
+AU_GHOST_E1,Colorectal,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_GHOST_E1,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST_E1,Colorectal,True,cells_exiting,16,3.0,1.2107729788164574,4.789227021183542
+AU_GHOST_E1,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST_E1,ER+ Breast,False,eliminated,16,0.0,0.0,0.0
+AU_GHOST_E1,ER+ Breast,False,cells_exiting,16,1.375,0.25942018065342665,2.490579819346573
+AU_GHOST_E1,ER+ Breast,True,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST_E1,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_GHOST_E1,ER+ Breast,True,cells_exiting,16,1.5,0.18519202923012368,2.814807970769876
+AU_GHOST_E1,Lung,False,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST_E1,Lung,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Lung,False,cells_exiting,16,2.25,0.05500417616190756,4.444995823838092
+AU_GHOST_E1,Lung,True,overt_any,16,-0.0625,-0.185,0.06
+AU_GHOST_E1,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Lung,True,cells_exiting,16,1.5625,0.07659300986456974,3.0484069901354305
+AU_GHOST_E1,Melanoma,False,overt_any,16,0.0,0.0,0.0
+AU_GHOST_E1,Melanoma,False,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST_E1,Melanoma,False,cells_exiting,16,1.0,0.3305325499573063,1.6694674500426938
+AU_GHOST_E1,Melanoma,True,overt_any,16,0.0,0.0,0.0
+AU_GHOST_E1,Melanoma,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Melanoma,True,cells_exiting,16,0.875,0.28496186563917747,1.4650381343608225
+AU_GHOST_E1,Prostate,False,overt_any,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Prostate,False,eliminated,16,0.0625,-0.06,0.185
+AU_GHOST_E1,Prostate,False,cells_exiting,16,2.375,0.5779621595525597,4.17203784044744
+AU_GHOST_E1,Prostate,True,overt_any,16,0.0,0.0,0.0
+AU_GHOST_E1,Prostate,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_GHOST_E1,Prostate,True,cells_exiting,16,2.25,0.6546755815822289,3.8453244184177713
+AU_CREW,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+AU_CREW,Colorectal,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_CREW,Colorectal,False,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Colorectal,True,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+AU_CREW,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_CREW,Colorectal,True,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,ER+ Breast,False,overt_any,16,-0.0625,-0.185,0.06
+AU_CREW,ER+ Breast,False,eliminated,16,0.0625,-0.06,0.185
+AU_CREW,ER+ Breast,False,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,ER+ Breast,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_CREW,ER+ Breast,True,eliminated,16,0.0625,-0.06,0.185
+AU_CREW,ER+ Breast,True,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Lung,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_CREW,Lung,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+AU_CREW,Lung,False,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_CREW,Lung,True,eliminated,16,0.0625,-0.06,0.185
+AU_CREW,Lung,True,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+AU_CREW,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_CREW,Melanoma,False,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_CREW,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_CREW,Melanoma,True,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Prostate,False,overt_any,16,0.0625,-0.06,0.185
+AU_CREW,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_CREW,Prostate,False,cells_exiting,16,0.0,0.0,0.0
+AU_CREW,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+AU_CREW,Prostate,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_CREW,Prostate,True,cells_exiting,16,0.0,0.0,0.0
+AU_ALL,Colorectal,False,overt_any,16,-0.375,-0.62,-0.13
+AU_ALL,Colorectal,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_ALL,Colorectal,False,cells_exiting,16,3.1875,1.1933444769777861,5.181655523022214
+AU_ALL,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+AU_ALL,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_ALL,Colorectal,True,cells_exiting,16,3.125,1.1175941284002047,5.132405871599795
+AU_ALL,ER+ Breast,False,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_ALL,ER+ Breast,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_ALL,ER+ Breast,False,cells_exiting,16,1.375,0.13700228863970287,2.612997711360297
+AU_ALL,ER+ Breast,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_ALL,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_ALL,ER+ Breast,True,cells_exiting,16,1.375,0.13700228863970287,2.612997711360297
+AU_ALL,Lung,False,overt_any,16,-0.25,-0.46913466179497937,-0.03086533820502063
+AU_ALL,Lung,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+AU_ALL,Lung,False,cells_exiting,16,1.5,0.3267253802568926,2.6732746197431076
+AU_ALL,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_ALL,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_ALL,Lung,True,cells_exiting,16,1.5,0.2997500260362429,2.700249973963757
+AU_ALL,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL,Melanoma,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_ALL,Melanoma,False,cells_exiting,16,1.0625,0.40585733969431037,1.7191426603056896
+AU_ALL,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL,Melanoma,True,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+AU_ALL,Melanoma,True,cells_exiting,16,1.0,0.43419673619416677,1.5658032638058332
+AU_ALL,Prostate,False,overt_any,16,0.0,0.0,0.0
+AU_ALL,Prostate,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_ALL,Prostate,False,cells_exiting,16,2.1875,0.5069714373150334,3.868028562684967
+AU_ALL,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL,Prostate,True,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+AU_ALL,Prostate,True,cells_exiting,16,2.25,0.547881711905231,3.952118288094769
+AU_ALL_DOORS,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+AU_ALL_DOORS,Colorectal,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_ALL_DOORS,Colorectal,False,cells_exiting,16,2.5,0.9817905282866926,4.018209471713307
+AU_ALL_DOORS,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+AU_ALL_DOORS,Colorectal,True,eliminated,16,0.0625,-0.06,0.185
+AU_ALL_DOORS,Colorectal,True,cells_exiting,16,2.3125,0.9182942822763447,3.706705717723655
+AU_ALL_DOORS,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_ALL_DOORS,ER+ Breast,False,eliminated,16,0.0625,-0.15433999477341198,0.279339994773412
+AU_ALL_DOORS,ER+ Breast,False,cells_exiting,16,1.125,0.1974449701859553,2.0525550298140445
+AU_ALL_DOORS,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+AU_ALL_DOORS,ER+ Breast,True,eliminated,16,0.0,0.0,0.0
+AU_ALL_DOORS,ER+ Breast,True,cells_exiting,16,1.1875,0.1877919176079449,2.187208082392055
+AU_ALL_DOORS,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+AU_ALL_DOORS,Lung,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+AU_ALL_DOORS,Lung,False,cells_exiting,16,1.4375,0.45801054965694843,2.416989450343052
+AU_ALL_DOORS,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+AU_ALL_DOORS,Lung,True,eliminated,16,0.0625,-0.06,0.185
+AU_ALL_DOORS,Lung,True,cells_exiting,16,1.25,0.24579882493595928,2.2542011750640407
+AU_ALL_DOORS,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL_DOORS,Melanoma,False,eliminated,16,0.0,-0.17892270211835426,0.17892270211835426
+AU_ALL_DOORS,Melanoma,False,cells_exiting,16,0.75,0.198523194806285,1.301476805193715
+AU_ALL_DOORS,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL_DOORS,Melanoma,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_ALL_DOORS,Melanoma,True,cells_exiting,16,0.75,0.198523194806285,1.301476805193715
+AU_ALL_DOORS,Prostate,False,overt_any,16,0.0,0.0,0.0
+AU_ALL_DOORS,Prostate,False,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+AU_ALL_DOORS,Prostate,False,cells_exiting,16,1.6875,0.3639707848584024,3.0110292151415976
+AU_ALL_DOORS,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+AU_ALL_DOORS,Prostate,True,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+AU_ALL_DOORS,Prostate,True,cells_exiting,16,1.625,0.4951629911059443,2.7548370088940555
+E7_AU_ALL,Colorectal,False,overt_any,16,-0.4375,-0.6885502937660102,-0.18644970623398982
+E7_AU_ALL,Colorectal,False,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_AU_ALL,Colorectal,False,cells_exiting,16,3.8125,1.403887069286557,6.221112930713443
+E7_AU_ALL,Colorectal,True,overt_any,16,-0.375,-0.62,-0.13
+E7_AU_ALL,Colorectal,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_AU_ALL,Colorectal,True,cells_exiting,16,3.5,1.330677525124492,5.669322474875508
+E7_AU_ALL,ER+ Breast,False,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_AU_ALL,ER+ Breast,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_AU_ALL,ER+ Breast,False,cells_exiting,16,1.625,0.09759315614121111,3.152406843858789
+E7_AU_ALL,ER+ Breast,True,overt_any,16,-0.1875,-0.3850253148333145,0.01002531483331448
+E7_AU_ALL,ER+ Breast,True,eliminated,16,0.0625,-0.06,0.185
+E7_AU_ALL,ER+ Breast,True,cells_exiting,16,1.625,0.09759315614121111,3.152406843858789
+E7_AU_ALL,Lung,False,overt_any,16,-0.3125,-0.5470696414003029,-0.07793035859969716
+E7_AU_ALL,Lung,False,eliminated,16,0.375,0.13,0.62
+E7_AU_ALL,Lung,False,cells_exiting,16,2.0,0.35041419340086044,3.6495858065991396
+E7_AU_ALL,Lung,True,overt_any,16,-0.125,-0.29236686251067345,0.042366862510673425
+E7_AU_ALL,Lung,True,eliminated,16,0.125,-0.042366862510673425,0.29236686251067345
+E7_AU_ALL,Lung,True,cells_exiting,16,1.6875,0.3639707848584024,3.0110292151415976
+E7_AU_ALL,Melanoma,False,overt_any,16,-0.0625,-0.185,0.06
+E7_AU_ALL,Melanoma,False,eliminated,16,0.1875,-0.01002531483331448,0.3850253148333145
+E7_AU_ALL,Melanoma,False,cells_exiting,16,1.0625,0.40585733969431037,1.7191426603056896
+E7_AU_ALL,Melanoma,True,overt_any,16,-0.0625,-0.185,0.06
+E7_AU_ALL,Melanoma,True,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_AU_ALL,Melanoma,True,cells_exiting,16,1.0625,0.5119309761710163,1.6130690238289835
+E7_AU_ALL,Prostate,False,overt_any,16,0.0,0.0,0.0
+E7_AU_ALL,Prostate,False,eliminated,16,0.25,0.03086533820502063,0.46913466179497937
+E7_AU_ALL,Prostate,False,cells_exiting,16,2.5625,0.299507972469486,4.8254920275305135
+E7_AU_ALL,Prostate,True,overt_any,16,-0.0625,-0.185,0.06
+E7_AU_ALL,Prostate,True,eliminated,16,0.3125,0.07793035859969716,0.5470696414003029
+E7_AU_ALL,Prostate,True,cells_exiting,16,2.375,0.5514361815390172,4.198563818460983

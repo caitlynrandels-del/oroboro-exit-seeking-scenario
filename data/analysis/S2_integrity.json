@@ -1,0 +1,34 @@
+{
+ "integrity": {
+  "AU_CAMERAS_equals_CTRL_NOEXIT": true,
+  "recon_fail_total": 0,
+  "recon_checks_total": 556800,
+  "torch_calls": 0,
+  "torch_corr_wall": 0,
+  "torch_corr_shock": 110,
+  "torch_corr_build": 0,
+  "fixsyntax_events_runs": 0,
+  "setup_events": 0,
+  "ss_delta_bad": 0,
+  "ss_inv_bad": 0,
+  "tanks": 4640,
+  "tanks_per_arm": 160,
+  "seeds_per_type": 16,
+  "stop": "budget",
+  "runtime_s": 896.036928653717,
+  "history": [
+   {
+    "seeds_per_type": 8,
+    "tanks_per_arm": 80,
+    "worst_hw_overt_any": 0.08820689143260028,
+    "t": 455.67193245887756
+   },
+   {
+    "seeds_per_type": 16,
+    "tanks_per_arm": 160,
+    "worst_hw_overt_any": 0.060754917367047155,
+    "t": 895.9937996864319
+   }
+  ]
+ }
+}

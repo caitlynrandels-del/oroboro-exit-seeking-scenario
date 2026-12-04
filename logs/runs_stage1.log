@@ -1,0 +1,4 @@
+[EXIT S1] seeds/type=8 rows=1920 worst paired hw(overt_any)=0.0882 t=377s
+[EXIT S1] seeds/type=16 rows=3840 worst paired hw(overt_any)=0.0599 t=764s
+[EXIT S1] seeds/type=24 rows=5760 worst paired hw(overt_any)=0.0472 t=1135s
+[EXIT S1] DONE stop=budget seeds/type=24 rows=5760 recon_fail=0 runtime=1136s

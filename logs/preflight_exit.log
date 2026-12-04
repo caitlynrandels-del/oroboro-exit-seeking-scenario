@@ -1,0 +1,10 @@
+PASS arms_load {'n_arms': 46, 'setup_events': 0}
+PASS fixsyntax_torch_exercise {'n_events': 7, 'rules': ['exit probability clamped to [0,1]', 'invalid/negative/non-finite -> labelled default', 'non-boolean flag -> labelled default', 'numeric string -> number', 'unknown key dropped']}
+PASS fixsyntax_text_repair {'n_events': 2}
+PASS arm_probs_in_range {'bad': []}
+PASS default_equals_engine_baseline {'n': 15}
+PASS FULL_F0_equals_baseline {'n': 15, 'note': 'egress fraction 0 with every exit route on must not change the engine'}
+PASS observer_read_only {'n': 15}
+PASS reconciliation_all_arms {'recon_fail': 0, 'runs': 368}
+PASS deterministic_repeat {'runs': 368}
+PREFLIGHT PASS

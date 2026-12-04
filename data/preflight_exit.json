@@ -1,0 +1,51 @@
+{
+ "ok": true,
+ "checks": {
+  "arms_load": {
+   "ok": true,
+   "n_arms": 46,
+   "setup_events": 0
+  },
+  "fixsyntax_torch_exercise": {
+   "ok": true,
+   "n_events": 7,
+   "rules": [
+    "exit probability clamped to [0,1]",
+    "invalid/negative/non-finite -> labelled default",
+    "non-boolean flag -> labelled default",
+    "numeric string -> number",
+    "unknown key dropped"
+   ]
+  },
+  "fixsyntax_text_repair": {
+   "ok": true,
+   "n_events": 2
+  },
+  "arm_probs_in_range": {
+   "ok": true,
+   "bad": []
+  },
+  "default_equals_engine_baseline": {
+   "ok": true,
+   "n": 15
+  },
+  "FULL_F0_equals_baseline": {
+   "ok": true,
+   "n": 15,
+   "note": "egress fraction 0 with every exit route on must not change the engine"
+  },
+  "observer_read_only": {
+   "ok": true,
+   "n": 15
+  },
+  "reconciliation_all_arms": {
+   "ok": true,
+   "recon_fail": 0,
+   "runs": 368
+  },
+  "deterministic_repeat": {
+   "ok": true,
+   "runs": 368
+  }
+ }
+}

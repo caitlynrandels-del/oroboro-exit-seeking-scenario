@@ -35,3 +35,8 @@ Tanks hold only a few cells, both stages stopped on a time budget before the 0.0
 Code and write-ups are shared for review. No third-party patient data are in this repository. Literature metadata under `sources/` are public bibliographic records.
 
 See [ERRATA.md](ERRATA.md) for a wording correction to `RESULTS_SUMMARY.md` ("saturates" should read "levels off, with overlapping intervals").
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.

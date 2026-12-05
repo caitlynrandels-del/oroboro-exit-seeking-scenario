@@ -1,4 +1,4 @@
-# Oroboro exit-seeking scenario (speculative modeling)
+# Oroboro exit-seeking scenario
 
 **Scope note: speculative computational modeling only. No clinical claims, no medical advice, and nothing here is about any real person or any treatment.** Every setting in the simulation is an assumed, labelled value (`ASSUMPTIONS.md`). The numbers describe how the model behaves under those assumptions, not how biology behaves.
 
